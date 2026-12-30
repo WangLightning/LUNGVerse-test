@@ -1,0 +1,29 @@
+row_label,col_label,value,n_cells
+Retrieved: KRT5⁻KRT17⁺,Healthy,0.0919765,511
+Retrieved: KRT5⁻KRT17⁺,ILD,0.516634,511
+Retrieved: KRT5⁻KRT17⁺,COVID-19,0.0254403,511
+Retrieved: KRT5⁻KRT17⁺,Adjacent,0.123288,511
+Retrieved: KRT5⁻KRT17⁺,LUAD,0.172211,511
+Retrieved: KRT5⁻KRT17⁺,LUSC,0.0273973,511
+Retrieved: KRT5⁻KRT17⁺,Others,0.0430528,511
+Query: KRT5⁻KRT17⁺,Healthy,0.0538585,1244
+Query: KRT5⁻KRT17⁺,ILD,0.941318,1244
+Query: KRT5⁻KRT17⁺,COVID-19,0.0,1244
+Query: KRT5⁻KRT17⁺,Adjacent,0.0,1244
+Query: KRT5⁻KRT17⁺,LUAD,0.0,1244
+Query: KRT5⁻KRT17⁺,LUSC,0.0,1244
+Query: KRT5⁻KRT17⁺,Others,0.00482315,1244
+Retrieved: Transitional AT2,Healthy,0.202804,2140
+Retrieved: Transitional AT2,ILD,0.38271,2140
+Retrieved: Transitional AT2,COVID-19,0.0658879,2140
+Retrieved: Transitional AT2,Adjacent,0.0588785,2140
+Retrieved: Transitional AT2,LUAD,0.219159,2140
+Retrieved: Transitional AT2,LUSC,0.0107477,2140
+Retrieved: Transitional AT2,Others,0.0598131,2140
+Query: Transitional AT2,Healthy,0.165262,5458
+Query: Transitional AT2,ILD,0.545621,5458
+Query: Transitional AT2,COVID-19,0.289117,5458
+Query: Transitional AT2,Adjacent,0.0,5458
+Query: Transitional AT2,LUAD,0.0,5458
+Query: Transitional AT2,LUSC,0.0,5458
+Query: Transitional AT2,Others,0.0,5458

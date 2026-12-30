@@ -1,0 +1,9 @@
+module,term,term_clean,go_id,n_hit,overlap,p,q,neg_log10_q,plot_order
+C2M043,ATP Biosynthetic Process (GO:0006754),ATP biosynthetic process,GO:0006754,8,8/23,1.8137422435836088e-10,9.640963015721564e-07,6.015879583158893,1
+C2M043,"Regulation Of mRNA Splicing, Via Spliceosome (GO:0048024)","Regulation of mRNA splicing, via spliceosome",GO:0048024,10,10/79,4.05782258814284e-08,9.835882103824578e-05,4.0071866855011615,2
+C2M043,Negative Regulation Of Apoptotic Process (GO:0043066),Negative regulation of apoptotic process,GO:0043066,16,16/331,3.0136774595901555e-06,0.0030734425273532,2.5123749036710685,3
+C2M043,Response To Unfolded Protein (GO:0006986),Response to unfolded protein,GO:0006986,6,6/39,7.307145541193859e-06,0.0063413393663293,2.1978190042676475,4
+C2M043,Positive Regulation Of Endothelial Cell Migration (GO:0010595),Positive regulation of endothelial cell migration,GO:0010595,7,7/61,9.24752223238212e-06,0.0074717853770467,2.126575611470548,5
+C2M043,Formation Of Cytoplasmic Translation Initiation Complex (GO:0001732),Formation of cytoplasmic translation initiation complex,GO:0001732,4,4/14,2.0015911122773983e-05,0.012562486218431,1.900924401674254,6
+C2M043,Proton Transmembrane Transport (GO:1902600),Proton transmembrane transport,GO:1902600,5,5/31,3.457827092355569e-05,0.018413977093185,1.7348524014424649,7
+C2M043,protein-DNA Complex Organization (GO:0071824),Protein-DNA complex organization,GO:0071824,6,6/53,4.463545896399147e-05,0.0227362677711218,1.6432808245839257,8

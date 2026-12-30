@@ -1,0 +1,19 @@
+label,group
+lymphoid interstitial pneumonia,ILD
+anthracosis,ILD
+hypersensitivity pneumonitis,ILD
+pulmonary sarcoidosis,ILD
+lymphangioleiomyomatosis,LAM
+chronic obstructive pulmonary disease,COPD
+normal,Healthy
+tuberculosis,TB
+non-specific interstitial pneumonia,ILD
+systemic sclerosis-associated ILD,ILD
+idiopathic pulmonary fibrosis,ILD
+pulmonary fibrosis,ILD
+cystic fibrosis,Cystic fibrosis
+LUSC adjacent normal,Adjacent
+LUAD adjacent normal,Adjacent
+lung squamous cell carcinoma,Cancer
+lung adenocarcinoma,Cancer
+COVID-19,COVID-19

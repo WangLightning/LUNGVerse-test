@@ -1,0 +1,21 @@
+method,dataset,dataset_label,n_retrieved
+LUNGVerse,He_2022,He 2022,538
+Geneformer,He_2022,He 2022,587
+scGPT,He_2022,He 2022,406
+scGPT-Lung,He_2022,He 2022,209
+CellPLM,He_2022,He 2022,184
+UCE,He_2022,He 2022,232
+scFoundation,He_2022,He 2022,398
+Nicheformer,He_2022,He 2022,589
+scCello,He_2022,He 2022,285
+Marker filtering,He_2022,He 2022,656
+LUNGVerse,Sountoulidis_2023,Sountoulidis 2023,534
+Geneformer,Sountoulidis_2023,Sountoulidis 2023,17
+scGPT,Sountoulidis_2023,Sountoulidis 2023,238
+scGPT-Lung,Sountoulidis_2023,Sountoulidis 2023,548
+CellPLM,Sountoulidis_2023,Sountoulidis 2023,776
+UCE,Sountoulidis_2023,Sountoulidis 2023,130
+scFoundation,Sountoulidis_2023,Sountoulidis 2023,223
+Nicheformer,Sountoulidis_2023,Sountoulidis 2023,17
+scCello,Sountoulidis_2023,Sountoulidis 2023,508
+Marker filtering,Sountoulidis_2023,Sountoulidis 2023,1146

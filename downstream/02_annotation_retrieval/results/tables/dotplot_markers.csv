@@ -1,0 +1,31 @@
+group,n,gene,mean,scaled,frac,order_row,order_col,normalization
+Quach_2024 | Query TP cell,805,SCGB3A2,6.67903,1,1,0,0,scaled is mean expression scaled within dataset to the group maximum
+Quach_2024 | Query TP cell,805,SFTPB,2.21647,1,0.78882,0,1,scaled is mean expression scaled within dataset to the group maximum
+Quach_2024 | Query TP cell,805,CFTR,0.869423,1,0.664596,0,2,scaled is mean expression scaled within dataset to the group maximum
+Quach_2024 | Query TP cell,805,CXCL17,1.58917,1,0.857143,0,3,scaled is mean expression scaled within dataset to the group maximum
+Quach_2024 | Query TP cell,805,CP,1.05418,1,0.619876,0,4,scaled is mean expression scaled within dataset to the group maximum
+Quach_2024 | Query TP cell,805,CYB5A,2.76407,1,0.985093,0,5,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,SCGB3A2,6.31879,1,0.998141,1,0,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,SFTPB,2.11056,1,0.665428,1,1,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,CFTR,0.412183,1,0.418216,1,2,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,CXCL17,1.32544,1,0.717472,1,3,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,CP,0.502959,1,0.336431,1,4,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Retrieved cell,538,CYB5A,2.90486,1,0.972119,1,5,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,SCGB3A2,1.04011,0.164606,0.511438,2,0,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,SFTPB,1.14856,0.544195,0.500204,2,1,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,CFTR,0.119744,0.290512,0.14808,2,2,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,CXCL17,0.237073,0.178863,0.253268,2,3,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,CP,0.0451526,0.089774,0.0461601,2,4,scaled is mean expression scaled within dataset to the group maximum
+He_2022 | Background cell,9792,CYB5A,1.59935,0.550578,0.914114,2,5,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,SCGB3A2,5.4456,1,0.998127,3,0,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,SFTPB,0.490847,1,0.325843,3,1,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,CFTR,0.975874,1,0.713483,3,2,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,CXCL17,0.616828,1,0.524345,3,3,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,CP,0.0965703,1,0.102996,3,4,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Retrieved cell,534,CYB5A,2.29713,1,0.983146,3,5,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,SCGB3A2,0.941698,0.172928,0.450419,4,0,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,SFTPB,0.322323,0.656668,0.303571,4,1,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,CFTR,0.479067,0.490911,0.424381,4,2,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,CXCL17,0.143987,0.233432,0.19603,4,3,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,CP,0.0157259,0.162844,0.0246409,4,4,scaled is mean expression scaled within dataset to the group maximum
+Sountoulidis_2023 | Background cell,10024,CYB5A,1.27325,0.554276,0.912709,4,5,scaled is mean expression scaled within dataset to the group maximum

@@ -1,0 +1,27 @@
+state,group,n
+Query: KRT5⁻KRT17⁺,KRT5-/KRT17+,529
+Query: KRT5⁻KRT17⁺,Aberrant_Basaloid,30
+Query: Transitional AT2,Transitional AT2,1431
+Query: Transitional AT2,Other,8
+Retrieved: KRT5⁻KRT17⁺,KRT5-/KRT17+,139
+Retrieved: KRT5⁻KRT17⁺,AT2 cells,51
+Retrieved: KRT5⁻KRT17⁺,Tumor cells LUAD,50
+Retrieved: KRT5⁻KRT17⁺,Unannotated,16
+Retrieved: KRT5⁻KRT17⁺,Basal,16
+Retrieved: KRT5⁻KRT17⁺,Secretory - SCGB3A2+,13
+Retrieved: KRT5⁻KRT17⁺,AT1,9
+Retrieved: KRT5⁻KRT17⁺,Aberrant_Basaloid,8
+Retrieved: KRT5⁻KRT17⁺,Other,63
+Retrieved: Transitional AT2,Unannotated,156
+Retrieved: Transitional AT2,Secretory - SCGB3A2+,141
+Retrieved: Transitional AT2,AT2,97
+Retrieved: Transitional AT2,KRT5-/KRT17+,74
+Retrieved: Transitional AT2,Transitional AT2,72
+Retrieved: Transitional AT2,Tumor cells LUAD,61
+Retrieved: Transitional AT2,Airway Epithelium,58
+Retrieved: Transitional AT2,transitional club/AT2,49
+Retrieved: Transitional AT2,AT2 cells,43
+Retrieved: Transitional AT2,AT2-1,37
+Retrieved: Transitional AT2,AT1,36
+Retrieved: Transitional AT2,Proliferating - Epi,24
+Retrieved: Transitional AT2,Other,95

@@ -1,0 +1,73 @@
+order_row,order_col,row_label,col_label,value,color_hex,normalization
+0,0,proliferation,C1,2.59253,#a50026,z-score across clusters of the mean program rank; color scale -2 to 2
+0,1,proliferation,C2,0.0655648,#fffab7,z-score across clusters of the mean program rank; color scale -2 to 2
+0,2,proliferation,C3,-0.215355,#eff9dd,z-score across clusters of the mean program rank; color scale -2 to 2
+0,3,proliferation,C4,-0.500115,#d1ecf4,z-score across clusters of the mean program rank; color scale -2 to 2
+0,4,proliferation,C5,-0.638504,#c1e4ef,z-score across clusters of the mean program rank; color scale -2 to 2
+0,5,proliferation,C6,-0.473493,#d6eef5,z-score across clusters of the mean program rank; color scale -2 to 2
+0,6,proliferation,C7,-0.43927,#daf0f6,z-score across clusters of the mean program rank; color scale -2 to 2
+0,7,proliferation,C8,-0.391356,#e0f3f8,z-score across clusters of the mean program rank; color scale -2 to 2
+1,0,distal tip,C1,0.986651,#f98e52,z-score across clusters of the mean program rank; color scale -2 to 2
+1,1,distal tip,C2,0.926949,#fa9857,z-score across clusters of the mean program rank; color scale -2 to 2
+1,2,distal tip,C3,0.309069,#fee79b,z-score across clusters of the mean program rank; color scale -2 to 2
+1,3,distal tip,C4,-0.0461747,#fcfec5,z-score across clusters of the mean program rank; color scale -2 to 2
+1,4,distal tip,C5,1.28866,#ed5f3c,z-score across clusters of the mean program rank; color scale -2 to 2
+1,5,distal tip,C6,-0.863949,#a1d1e5,z-score across clusters of the mean program rank; color scale -2 to 2
+1,6,distal tip,C7,-0.926805,#99cae1,z-score across clusters of the mean program rank; color scale -2 to 2
+1,7,distal tip,C8,-1.6744,#4167ad,z-score across clusters of the mean program rank; color scale -2 to 2
+2,0,proximal airway progenitor,C1,0.396573,#fee090,z-score across clusters of the mean program rank; color scale -2 to 2
+2,1,proximal airway progenitor,C2,0.28413,#fee99d,z-score across clusters of the mean program rank; color scale -2 to 2
+2,2,proximal airway progenitor,C3,0.827497,#fcaa5f,z-score across clusters of the mean program rank; color scale -2 to 2
+2,3,proximal airway progenitor,C4,-0.771058,#aedbea,z-score across clusters of the mean program rank; color scale -2 to 2
+2,4,proximal airway progenitor,C5,-1.97787,#323896,z-score across clusters of the mean program rank; color scale -2 to 2
+2,5,proximal airway progenitor,C6,-0.104019,#f7fcce,z-score across clusters of the mean program rank; color scale -2 to 2
+2,6,proximal airway progenitor,C7,1.58225,#d83128,z-score across clusters of the mean program rank; color scale -2 to 2
+2,7,proximal airway progenitor,C8,-0.237506,#ecf8e2,z-score across clusters of the mean program rank; color scale -2 to 2
+3,0,AT1,C1,-0.6528,#bfe3ef,z-score across clusters of the mean program rank; color scale -2 to 2
+3,1,AT1,C2,-0.484196,#d6eef5,z-score across clusters of the mean program rank; color scale -2 to 2
+3,2,AT1,C3,0.165749,#fff2ac,z-score across clusters of the mean program rank; color scale -2 to 2
+3,3,AT1,C4,1.12634,#f57748,z-score across clusters of the mean program rank; color scale -2 to 2
+3,4,AT1,C5,0.903851,#fb9d59,z-score across clusters of the mean program rank; color scale -2 to 2
+3,5,AT1,C6,-1.36197,#6095c4,z-score across clusters of the mean program rank; color scale -2 to 2
+3,6,AT1,C7,1.44098,#e24731,z-score across clusters of the mean program rank; color scale -2 to 2
+3,7,AT1,C8,-1.13796,#7db4d5,z-score across clusters of the mean program rank; color scale -2 to 2
+4,0,AT2,C1,-0.68242,#bbe1ed,z-score across clusters of the mean program rank; color scale -2 to 2
+4,1,AT2,C2,-0.428613,#dcf1f7,z-score across clusters of the mean program rank; color scale -2 to 2
+4,2,AT2,C3,-0.258044,#ebf7e4,z-score across clusters of the mean program rank; color scale -2 to 2
+4,3,AT2,C4,0.0817444,#fff8b5,z-score across clusters of the mean program rank; color scale -2 to 2
+4,4,AT2,C5,2.58928,#a50026,z-score across clusters of the mean program rank; color scale -2 to 2
+4,5,AT2,C6,-0.505515,#d1ecf4,z-score across clusters of the mean program rank; color scale -2 to 2
+4,6,AT2,C7,-0.387302,#e1f3f6,z-score across clusters of the mean program rank; color scale -2 to 2
+4,7,AT2,C8,-0.409133,#def2f7,z-score across clusters of the mean program rank; color scale -2 to 2
+5,0,basal,C1,-1.72964,#3e60aa,z-score across clusters of the mean program rank; color scale -2 to 2
+5,1,basal,C2,-1.01252,#8ec2dc,z-score across clusters of the mean program rank; color scale -2 to 2
+5,2,basal,C3,1.7845,#be1827,z-score across clusters of the mean program rank; color scale -2 to 2
+5,3,basal,C4,0.0627957,#fffab7,z-score across clusters of the mean program rank; color scale -2 to 2
+5,4,basal,C5,-0.25698,#ebf7e4,z-score across clusters of the mean program rank; color scale -2 to 2
+5,5,basal,C6,0.301793,#fee79b,z-score across clusters of the mean program rank; color scale -2 to 2
+5,6,basal,C7,0.796725,#fdaf62,z-score across clusters of the mean program rank; color scale -2 to 2
+5,7,basal,C8,0.0533315,#fffbb9,z-score across clusters of the mean program rank; color scale -2 to 2
+6,0,neuroendocrine,C1,-0.428794,#dcf1f7,z-score across clusters of the mean program rank; color scale -2 to 2
+6,1,neuroendocrine,C2,-0.336401,#e5f5ef,z-score across clusters of the mean program rank; color scale -2 to 2
+6,2,neuroendocrine,C3,-0.350208,#e4f4f1,z-score across clusters of the mean program rank; color scale -2 to 2
+6,3,neuroendocrine,C4,-0.351482,#e4f4f1,z-score across clusters of the mean program rank; color scale -2 to 2
+6,4,neuroendocrine,C5,-0.487308,#d4edf4,z-score across clusters of the mean program rank; color scale -2 to 2
+6,5,neuroendocrine,C6,2.63995,#a50026,z-score across clusters of the mean program rank; color scale -2 to 2
+6,6,neuroendocrine,C7,-0.256796,#ebf7e4,z-score across clusters of the mean program rank; color scale -2 to 2
+6,7,neuroendocrine,C8,-0.428965,#dcf1f7,z-score across clusters of the mean program rank; color scale -2 to 2
+7,0,secretory club,C1,-1.13271,#7db4d5,z-score across clusters of the mean program rank; color scale -2 to 2
+7,1,secretory club,C2,-0.944525,#97c9e0,z-score across clusters of the mean program rank; color scale -2 to 2
+7,2,secretory club,C3,-0.631485,#c1e4ef,z-score across clusters of the mean program rank; color scale -2 to 2
+7,3,secretory club,C4,-0.147967,#f3fbd4,z-score across clusters of the mean program rank; color scale -2 to 2
+7,4,secretory club,C5,-0.166738,#f2fad6,z-score across clusters of the mean program rank; color scale -2 to 2
+7,5,secretory club,C6,-0.0303354,#fdfec2,z-score across clusters of the mean program rank; color scale -2 to 2
+7,6,secretory club,C7,2.12385,#a50026,z-score across clusters of the mean program rank; color scale -2 to 2
+7,7,secretory club,C8,0.929906,#fa9857,z-score across clusters of the mean program rank; color scale -2 to 2
+8,0,ciliated,C1,-0.470824,#d6eef5,z-score across clusters of the mean program rank; color scale -2 to 2
+8,1,ciliated,C2,-0.380388,#e1f3f6,z-score across clusters of the mean program rank; color scale -2 to 2
+8,2,ciliated,C3,-0.398886,#e0f3f8,z-score across clusters of the mean program rank; color scale -2 to 2
+8,3,ciliated,C4,-0.476835,#d6eef5,z-score across clusters of the mean program rank; color scale -2 to 2
+8,4,ciliated,C5,-0.383226,#e1f3f6,z-score across clusters of the mean program rank; color scale -2 to 2
+8,5,ciliated,C6,-0.40834,#def2f7,z-score across clusters of the mean program rank; color scale -2 to 2
+8,6,ciliated,C7,-0.112269,#f6fbd0,z-score across clusters of the mean program rank; color scale -2 to 2
+8,7,ciliated,C8,2.63077,#a50026,z-score across clusters of the mean program rank; color scale -2 to 2

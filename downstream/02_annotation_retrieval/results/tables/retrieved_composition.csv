@@ -1,0 +1,10 @@
+order,study,label,n,total,pct
+0,He_2022,Mid airway progenitor,153,538,28.4387
+1,He_2022,Club,146,538,27.1375
+2,He_2022,Late airway progenitor,77,538,14.3123
+3,He_2022,Proximal secretory,43,538,7.99257
+4,He_2022,Other,119,538,22.119
+5,Sountoulidis_2023,Proximal secretory,321,534,60.1124
+6,Sountoulidis_2023,Proximal progenitor,119,534,22.2846
+7,Sountoulidis_2023,Intermediate,39,534,7.30337
+8,Sountoulidis_2023,Other,55,534,10.2996

@@ -1,0 +1,68 @@
+# Annotation benchmark, two case reviews, and triple-positive cell retrieval.
+# root is the absolute directory that contains data/. Replace it with your own path before use.
+# Every input path below is relative to it.
+# Summary tables and figures are written next to these scripts, under results/.
+# Cell coordinates stay under root and are not copied into results/.
+
+root: /path/to/lungverse_data
+
+figures:
+  dpi: 600
+  scatter_dpi: 300
+
+annotation:
+  k: 30
+  cap: 100
+  min_class_size: 10
+  n_repeats: 50
+  seed: 42
+  owl: data/annotation/cl.owl
+  metrics: data/annotation/metrics.csv
+  datasets: [Hu_2024, Zhao_2024, Wells_2025, Wong_2024, Mellors_2025, Zuani_2024]
+  references:
+    LUNGAtlas:
+      labels: data/annotation/references/LUNGAtlas/labels.csv
+      embeddings: data/annotation/references/LUNGAtlas
+    HLCA:
+      labels: data/annotation/references/HLCA/labels.csv
+      embeddings: data/annotation/references/HLCA
+  methods:
+    - {id: LUNGVerse_LUNGAtlas, label: "LUNGVerse (LUNGAtlas)", reference: LUNGAtlas, embedding: LUNGVerse}
+    - {id: LUNGVerse_HLCA, label: "LUNGVerse (HLCA)", reference: HLCA, embedding: LUNGVerse}
+    - {id: scCello, label: scCello, reference: HLCA, embedding: scCello}
+    - {id: scGPT, label: scGPT, reference: HLCA, embedding: scGPT}
+    - {id: scFoundation, label: scFoundation, reference: HLCA, embedding: scFoundation}
+    - {id: Nicheformer, label: Nicheformer, reference: HLCA, embedding: Nicheformer}
+    - {id: CellPLM, label: CellPLM, reference: HLCA, embedding: CellPLM}
+    - {id: Geneformer, label: Geneformer, reference: HLCA, embedding: Geneformer}
+    - {id: scGPT-Lung, label: scGPT-Lung, reference: HLCA, embedding: scGPT_lung}
+    - {id: UCE, label: UCE, reference: HLCA, embedding: UCE}
+    - {id: GeneCompass, label: GeneCompass, reference: HLCA, embedding: GeneCompass}
+  queries: data/annotation/queries
+
+audit:
+  mellors:
+    annotation: data/audit/mellors/annotation.csv
+    markers: data/audit/mellors/markers.csv
+    dotplot: data/audit/mellors/dotplot.csv
+  zuani:
+    annotation: data/audit/zuani/annotation.csv
+    markers: data/audit/zuani/markers.csv
+    scores: data/audit/zuani/scores.csv
+    cnv: data/audit/zuani/cnv.csv
+
+query:
+  k: 15
+  min_support: 3
+  genes: [SCGB3A2, SFTPB, CFTR, CXCL17, CP, CYB5A]
+  markers: data/query/dotplot_markers.csv
+  composition: data/query/retrieved_composition.csv
+  hit_counts: data/query/hit_counts.csv
+  program_scores: data/query/program_scores.csv
+  bottom_expression: data/query/bottom_expression.csv
+  umap_methods: [LUNGVerse, "Marker filtering", Geneformer, scGPT, scFoundation, scCello]
+  targets:
+    - {id: He_2022, label: "He 2022", embedding: data/query/embeddings/He_2022/LUNGVerse.npy, cells: data/query/epithelial/He_2022.csv, umap: data/query/umap_He_2022.csv}
+    - {id: Sountoulidis_2023, label: "Sountoulidis 2023", embedding: data/query/embeddings/Sountoulidis_2023/LUNGVerse.npy, cells: data/query/epithelial/Sountoulidis_2023.csv, umap: data/query/umap_Sountoulidis_2023.csv}
+  query_embedding: data/query/embeddings/Quach_2024/LUNGVerse.npy
+  query_cells: data/query/quach_tp_cells.csv

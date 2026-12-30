@@ -1,0 +1,21 @@
+state,group,n
+KRT5⁻KRT17⁺,Healthy,516
+KRT5⁻KRT17⁺,ILD,1983
+KRT5⁻KRT17⁺,COVID-19,154
+KRT5⁻KRT17⁺,Adjacent,418
+KRT5⁻KRT17⁺,COPD,12
+KRT5⁻KRT17⁺,LUAD,1767
+KRT5⁻KRT17⁺,LUSC,177
+KRT5⁻KRT17⁺,Cancer_other,193
+KRT5⁻KRT17⁺,TB,11
+KRT5⁻KRT17⁺,Cystic fibrosis,2
+KRT5⁻KRT17⁺,LAM,5
+Transitional AT2,Healthy,2543
+Transitional AT2,ILD,3183
+Transitional AT2,COVID-19,530
+Transitional AT2,Adjacent,746
+Transitional AT2,COPD,4
+Transitional AT2,LUAD,4997
+Transitional AT2,LUSC,97
+Transitional AT2,Cancer_other,48
+Transitional AT2,LAM,1

@@ -1,0 +1,31 @@
+LUNGVerse Noncommercial Research License 1.0
+
+Copyright (c) 2026 LUNGVerse contributors
+
+Scope
+This license covers the original LUNGVerse source code and pretrained
+model weights distributed with this release (the "Materials"). It does
+not cover third-party software, third-party materials, or the demo data.
+Those items remain subject to their respective terms.
+
+Permission
+The copyright holders grant you a nonexclusive, royalty-free right to
+use, copy, modify, and redistribute the Materials, including fine-tuned
+weights, solely for noncommercial research. You may publish the results
+of that research.
+
+Conditions
+When sharing the Materials or modified versions, retain the copyright
+notice, include this license, identify any modifications, and distribute
+the Materials under these same terms.
+
+Commercial use, including use in a commercial product or paid service,
+requires separate written permission from the rights holders. No patent
+license is expressly granted. All rights not granted here are reserved.
+
+Disclaimer
+The Materials are provided "as is", without warranties of any kind,
+including warranties of merchantability, fitness for a particular
+purpose, and noninfringement. To the extent permitted by applicable law,
+the authors and rights holders shall not be liable for any claims or
+damages arising from the use of the Materials.

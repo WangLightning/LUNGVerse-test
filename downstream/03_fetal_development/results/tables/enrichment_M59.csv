@@ -1,0 +1,9 @@
+module,term,term_clean,go_id,n_hit,overlap,p,q,neg_log10_q,plot_order
+C2M059,Positive Regulation Of Protein Dephosphorylation (GO:0035307),Positive regulation of protein dephosphorylation,GO:0035307,5,5/27,2.5093664648884626e-06,0.0027561469731698,2.559697627136428,1
+C2M059,Regulation Of Translation (GO:0006417),Regulation of translation,GO:0006417,10,10/185,3.016865370975804e-06,0.0030734425273532,2.5123749036710685,2
+C2M059,Positive Regulation Of Protein Modification Process (GO:0031401),Positive regulation of protein modification process,GO:0031401,9,9/155,5.414067781548796e-06,0.0049425516965739,2.3060487794914044,3
+C2M059,Regulation Of Apoptotic Process (GO:0042981),Regulation of apoptotic process,GO:0042981,15,15/498,1.415986934799312e-05,0.0098549886727507,2.006343870559037,4
+C2M059,Platelet Aggregation (GO:0070527),Platelet aggregation,GO:0070527,4,4/22,2.9366864233101847e-05,0.016383447257156,1.7855947126339788,5
+C2M059,Homotypic Cell-Cell Adhesion (GO:0034109),Homotypic cell-cell adhesion,GO:0034109,4,4/27,6.824531580455768e-05,0.027570323156124,1.559558143429992,6
+C2M059,Positive Regulation Of Interleukin-1 Production (GO:0032732),Positive regulation of interleukin-1 production,GO:0032732,4,4/28,7.911372796911015e-05,0.0292695810203191,1.5335834942339832,7
+C2M059,Positive Regulation Of Blood Vessel Endothelial Cell Migration (GO:0043536),Positive regulation of blood vessel endothelial cell migration,GO:0043536,4,4/31,0.0001192767417788,0.0383354472326633,1.4163994657703445,8

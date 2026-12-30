@@ -1,0 +1,20 @@
+*.h5ad
+*.npy
+*.bin
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+tutorials/outputs/
+dist/
+build/
+.pytest_cache/
+MANIFEST.tsv
+
+# GitHub Releases hosts the weights and demo data. Track only their READMEs here.
+/weights/**
+!/weights/**/
+!/weights/**/README.md
+/demo_data/**
+!/demo_data/**/
+!/demo_data/**/README.md

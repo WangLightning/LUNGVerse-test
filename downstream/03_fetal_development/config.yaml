@@ -1,0 +1,133 @@
+# Fetal lung atlas, epithelial trajectory, and C2 gene modules.
+# root is the absolute directory that contains data/. Replace it with your own path before use.
+# Every input path below is relative to it.
+# Summary tables and figures are written next to these scripts, under results/.
+# Cell coordinates stay under root and are not copied into results/.
+
+root: /path/to/lungverse_data
+
+bio_weight: 0.6
+batch_weight: 0.4
+spearman_rho: 0.6065
+spearman_label: "0.61"
+
+metrics:
+  - Leiden NMI
+  - Leiden ARI
+  - Silhouette label
+  - cLISI
+  - BRAS
+  - KBET
+  - Graph connectivity
+  - iLISI
+
+bio_metrics: [Leiden NMI, Leiden ARI, Silhouette label, cLISI]
+batch_metrics: [BRAS, KBET, Graph connectivity, iLISI]
+
+figures:
+  dpi: 600
+  scatter_dpi: 300
+  model_umap_dpi: 200
+  table_cm: [10.04, 9.10]
+
+# Embedding files are Embeddings_<id>.npy. Sampled UMAP files are Umap_<id>.npy.
+models:
+  - {id: LUNGVerse, label: LUNGVerse, color: "#E31A1C"}
+  - {id: pca, label: PCA, color: "#C7C7C7"}
+  - {id: harmony, label: Harmony, color: "#AEC7E8"}
+  - {id: scvi, label: scVI, color: "#98DF8A"}
+  - {id: concord, label: CONCORD, color: "#17BECF"}
+  - {id: geneformer, label: Geneformer, color: "#1F77B4"}
+  - {id: scgpt, label: scGPT, color: "#FF7F0E"}
+  - {id: scgpt_lung, label: scGPT-Lung, color: "#FFBB78"}
+  - {id: scfoundation, label: scFoundation, color: "#2CA02C"}
+  - {id: cellplm, label: CellPLM, color: "#9467BD"}
+  - {id: uce, label: UCE, color: "#8C564B"}
+  - {id: nicheformer, label: Nicheformer, color: "#E377C2"}
+  - {id: sccello, label: scCello, color: "#7F7F7F"}
+
+datasets: [He_2022, Sountoulidis_2023, Cao_2023, Barnes_2023, Quach_2024]
+dataset_colors:
+  He_2022: "#2ca02c"
+  Sountoulidis_2023: "#9467bd"
+  Cao_2023: "#ff7f0e"
+  Barnes_2023: "#1f77b4"
+  Quach_2024: "#d62728"
+
+cell_groups: [epithelial, endothelial, stromal, immune, others]
+cell_group_colors:
+  epithelial: "#ff7f0e"
+  endothelial: "#1f77b4"
+  stromal: "#9467bd"
+  immune: "#2ca02c"
+  others: "#999999"
+cell_group_draw: [others, epithelial, endothelial, stromal, immune]
+
+states:
+  - {id: C1, color: "#2ca02c"}
+  - {id: C2, color: "#98df8a"}
+  - {id: C3, color: "#aec7e8"}
+  - {id: C4, color: "#ffbb78"}
+  - {id: C5, color: "#1f77b4"}
+  - {id: C6, color: "#ff7f0e"}
+  - {id: C7, color: "#d62728"}
+  - {id: C8, color: "#ff9896"}
+
+fates:
+  - {id: distal, label: Distal, state: C5}
+  - {id: secretory, label: Secretory, state: C7}
+  - {id: ciliated, label: Ciliated, state: C8}
+  - {id: NE, label: Neuroendocrine, state: C6}
+
+modules:
+  - {id: C2M020, label: M20}
+  - {id: C2M043, label: M43}
+  - {id: C2M059, label: M59}
+
+atlas:
+  adata: data/atlas/adata.h5ad
+  embeddings_dir: data/atlas/embeddings
+  umap_dir: data/atlas/umap
+  sample_positions: data/atlas/sample_positions.npy
+  sample: data/atlas/sample.csv
+  metrics: data/atlas/metrics.csv
+  global_lineage: data/atlas/global/lineage.csv
+  global_dataset: data/atlas/global/dataset.csv
+  global_stage: data/atlas/global/stage.csv
+  batch_key: dataset
+  celltype_key: cell_group
+  n_neighbors: 30
+  min_dist: 0.4
+  metric: cosine
+  random_state: 42
+
+epithelium:
+  embedding: data/epithelium/Embeddings_LUNGVerse.npy
+  root_index: data/epithelium/dpt_root_index.txt
+  probabilities: data/epithelium/fate_probabilities.csv
+  n_neighbors: 15
+  leiden_resolution: 0.5
+  umap_pcw: data/epithelium/umap_pcw.csv
+  umap_dpt: data/epithelium/umap_dpt.csv
+  umap_states: data/epithelium/umap_states.csv
+  umap_bias: data/epithelium/umap_bias.csv
+  umap_programs: data/epithelium/umap_programs.csv
+  umap_cytotrace2: data/epithelium/umap_cytotrace2.csv
+  dpt_vs_pcw: data/epithelium/dpt_vs_pcw.csv
+  programs_pseudotime: data/epithelium/programs_pseudotime.csv
+  dpt_comparators: data/epithelium/dpt_vs_pcw_comparators.csv
+  dpt_rho: data/epithelium/dpt_comparator_rho.csv
+  cytotrace2_vs_dpt: data/epithelium/cytotrace2_vs_dpt.csv
+  composition: data/epithelium/cluster_composition.csv
+  paga: data/epithelium/cluster_paga.csv
+  markers: data/epithelium/marker_dotplot.csv
+  state_programs: data/epithelium/cluster_programs.csv
+  fate: data/epithelium/fate_architecture.csv
+  genes: data/epithelium/fate_genes.csv
+
+network:
+  edges: data/network
+  enrichment: data/network
+  cosine_out: data/network/cosine.csv
+  min_tokens: 5
+  min_donors: 3

@@ -1,0 +1,16 @@
+task_label,method_label,k,balanced_accuracy,n_donors,baseline
+Disease group prediction,LUNGVerse sample atlas,15,0.534451783878622,387,0.25
+Disease group prediction,LUNGVerse mean,15,0.6446875410608977,387,0.25
+Disease group prediction,LUNGVerse max,15,0.5860216012819081,387,0.25
+Disease group prediction,PCA mean,15,0.5533029825230766,387,0.25
+Disease group prediction,PCA max,15,0.4791785106496598,387,0.25
+LUAD/LUSC prediction,LUNGVerse sample atlas,15,0.5728260869565218,155,0.5
+LUAD/LUSC prediction,LUNGVerse mean,15,0.5869565217391305,155,0.5
+LUAD/LUSC prediction,LUNGVerse max,15,0.6032608695652174,155,0.5
+LUAD/LUSC prediction,PCA mean,15,0.5081521739130435,155,0.5
+LUAD/LUSC prediction,PCA max,15,0.4989130434782609,155,0.5
+Cancer early/late stage prediction,LUNGVerse sample atlas,15,0.6,135,0.5
+Cancer early/late stage prediction,LUNGVerse mean,15,0.4888888888888889,135,0.5
+Cancer early/late stage prediction,LUNGVerse max,15,0.5388888888888889,135,0.5
+Cancer early/late stage prediction,PCA mean,15,0.4944444444444444,135,0.5
+Cancer early/late stage prediction,PCA max,15,0.5,135,0.5

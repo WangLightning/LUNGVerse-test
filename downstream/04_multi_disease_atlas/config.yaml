@@ -1,0 +1,126 @@
+# Multi-disease atlas.
+# root is the absolute directory that contains data/. Replace it with your own path before use.
+# Cell coordinates, sample identifiers, and donor identifiers stay under root.
+
+root: /path/to/lungverse_data
+
+k: 15
+min_hits: 4
+bio_weight: 0.6
+batch_weight: 0.4
+metrics:
+  - Leiden NMI
+  - Leiden ARI
+  - Silhouette label
+  - cLISI
+  - BRAS
+  - KBET
+  - Graph connectivity
+  - iLISI
+bio_metrics:
+  - Leiden NMI
+  - Leiden ARI
+  - Silhouette label
+  - cLISI
+batch_metrics:
+  - BRAS
+  - KBET
+  - Graph connectivity
+  - iLISI
+
+compartments:
+  - {index: 0, name: Endothelial cells}
+  - {index: 1, name: T cells}
+  - {index: 2, name: NK cells}
+  - {index: 3, name: Neutrophils}
+  - {index: 4, name: Mast cells}
+  - {index: 5, name: B cells}
+  - {index: 6, name: DCs}
+  - {index: 7, name: Other epithelial cells}
+  - {index: 8, name: AT2 cells}
+  - {index: 9, name: Fibroblasts}
+  - {index: 10, name: Ciliated cells}
+  - {index: 11, name: Macrophages}
+  - {index: 12, name: Monocytes}
+
+representations:
+  - {id: sample_atlas, label: LUNGVerse sample atlas}
+  - {id: mean, label: LUNGVerse mean}
+  - {id: max, label: LUNGVerse max}
+  - {id: pca_mean, label: PCA mean}
+  - {id: pca_max, label: PCA max}
+
+# Top-to-bottom order of the 18 fine disease leaves in Fig. 5e.
+disease_tree_top_to_bottom:
+  - lymphoid interstitial pneumonia
+  - anthracosis
+  - hypersensitivity pneumonitis
+  - pulmonary sarcoidosis
+  - lymphangioleiomyomatosis
+  - chronic obstructive pulmonary disease
+  - normal
+  - tuberculosis
+  - non-specific interstitial pneumonia
+  - systemic sclerosis-associated ILD
+  - idiopathic pulmonary fibrosis
+  - pulmonary fibrosis
+  - cystic fibrosis
+  - LUSC adjacent normal
+  - LUAD adjacent normal
+  - lung squamous cell carcinoma
+  - lung adenocarcinoma
+  - COVID-19
+
+cell:
+  compartments: data/cell/umap_compartments.csv
+  disease: data/cell/umap_disease.csv
+  celltype: data/cell/umap_celltype.csv
+  dataset: data/cell/umap_dataset.csv
+
+sample:
+  umap: data/sample/umap_disease.csv
+  tree_group: data/sample/tree_group.csv
+  tree_disease: data/sample/tree_disease.csv
+  tree_dataset: data/sample/tree_dataset.csv
+  disease_tree: data/sample/disease_tree.csv
+  separation: data/sample/separation.csv
+  representations: data/sample/umap_representations.csv
+  metrics: data/sample/metrics.csv
+  accuracy: data/sample/accuracy.csv
+
+attribution:
+  directory: data/attribution
+  top_genes: 8
+  main:
+    - {slug: Cancer_C1, title: T cells}
+    - {slug: Cancer_C11, title: Macrophages}
+    - {slug: COPD_C8, title: AT2 cells}
+    - {slug: Cystic_fibrosis_C10, title: Ciliated cells}
+  supplement_diseases:
+    - Cancer
+    - ILD
+    - Cystic fibrosis
+    - COVID-19
+
+epithelium:
+  umap: data/epithelium/umap_epithelium.csv
+  query: data/epithelium/umap_query.csv
+  states: data/epithelium/umap_states.csv
+  composition_query: data/epithelium/composition_query.csv
+  markers: data/epithelium/markers.csv
+  markers_supp: data/epithelium/markers_supp.csv
+  go: data/epithelium/go_krt17.csv
+  quadrant: data/epithelium/gene_quadrant.csv
+  volcano: data/epithelium/volcano.csv
+  pathway: data/epithelium/pathway.csv
+  composition_disease: data/epithelium/composition_disease.csv
+  composition_dataset: data/epithelium/composition_dataset.csv
+  hits_dataset: data/epithelium/hits_dataset.csv
+  hits_author: data/epithelium/hits_author.csv
+  umap_disease: data/epithelium/umap_by_disease.csv
+
+figures:
+  dpi: 300
+  scatter_dpi: 160
+  table_cm: [16.5, 6.2]
+  point_size: 0.04

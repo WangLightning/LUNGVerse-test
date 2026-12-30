@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lungverse"
+version = "1.0.1"
+description = "Cell embeddings for human lung single-cell RNA-seq"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.4",
+  "transformers>=4.36,<5",
+  "anndata>=0.10",
+  "numpy",
+  "scipy",
+  "pandas",
+  "tqdm",
+  "h5py",
+  "scanpy>=1.10",
+  "matplotlib",
+  "umap-learn",
+  "igraph",
+  "leidenalg",
+  "jupyter",
+  "ipykernel",
+]
+
+[project.scripts]
+lungverse = "lungverse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
